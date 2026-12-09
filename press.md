@@ -127,6 +127,7 @@ Booking, press, sessions, or collaboration: **[booking@randbrown.com](mailto:boo
 | nightjar | [Bandcamp](https://nightjar2.bandcamp.com/) · [Spotify](https://open.spotify.com/artist/7gUIO18J1PamynuT9W1xfr) |
 | Bandcamp | [Dysmorphic Demiurge](https://dysmorphicdemiurge.bandcamp.com/) |
 | YouTube | [@skinnyriz](https://www.youtube.com/@skinnyriz) |
+| Twitch | [twitch.tv/randbrown](https://twitch.tv/randbrown) |
 | Instagram | [@randbrown](https://instagram.com/randbrown) · voidstar: [@voidstar0](https://instagram.com/voidstar0) |
 | voidstar | [voidstar.sh](https://voidstar.sh) |
 | GitHub | [@randbrown](https://github.com/randbrown) |

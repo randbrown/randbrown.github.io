@@ -13,6 +13,8 @@ permalink: /music/
 
 [Spotify - https://open.spotify.com/artist/3EmqGxyni2sorqbKgw2fTm](https://open.spotify.com/artist/3EmqGxyni2sorqbKgw2fTm)
 
+[Twitch (live streams) - https://twitch.tv/randbrown](https://twitch.tv/randbrown)
+
 [Press kit / EPK - bios, photos, links, booking](/press/)
 
 
